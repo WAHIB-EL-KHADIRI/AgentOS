@@ -35,9 +35,9 @@
   },
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "eventsource": "^5.1.5"
+    "eventsource": "^5.1.6"
   }
 }
